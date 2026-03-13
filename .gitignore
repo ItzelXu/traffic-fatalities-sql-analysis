@@ -1,0 +1,27 @@
+# ── Large GIS data files ──────────────────────────────────────
+State_Assembly_Districts_(2021).kml
+*.kml
+*.shp
+*.shx
+*.dbf
+*.prj
+
+# ── Archives ──────────────────────────────────────────────────
+*.zip
+*.tar
+*.gz
+*.7z
+*.rar
+
+# ── Video files ───────────────────────────────────────────────
+*.mp4
+*.avi
+*.mov
+
+# ── QGIS project files (binary, not useful on GitHub) ────────
+*.qgz
+*.qgs
+
+# ── OS ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db

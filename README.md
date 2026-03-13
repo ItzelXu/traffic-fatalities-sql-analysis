@@ -101,14 +101,13 @@ ORDER BY CASE month_of_crash_name WHEN 'January' THEN 1 ... END
 
 ## GIS Visualization
 
+![California Assembly District GIS Animation](gis_visualization.gif)
+
+*Animated choropleth over California State Assembly Districts (2021 boundaries) — each frame reveals the spatial distribution of traffic fatality density shifting across districts. High-fatality clusters concentrate in the greater Los Angeles basin and Central Valley corridors, while coastal and northern districts show lower but persistent risk.*
+
 ![California Traffic Crash Map](2.12.png)
 
-*Geographic distribution of traffic fatalities across California State Assembly Districts (2021 boundaries), visualized in QGIS.*
-
-**GIS Data:**
-- `QGIS.qgz` — QGIS project file
-- `State_Assembly_Districts_(2021).kml` — California district boundaries
-- Sample aggregated crash counts by district (`*.csv` files)
+*Static snapshot: fatality counts mapped by Assembly District, color-coded by danger tier (HIGH / MEDIUM / LOW) derived from the BigQuery danger signal query.*
 
 ## Key Findings
 
@@ -150,7 +149,8 @@ Traffic_Fatalities_System_SQL/
 ├── CHANGELOG.md
 ├── final_project_report.pdf           ← Full analysis report
 ├── traffic_fatalities_presentation.pptx
-├── 2.12.png                           ← QGIS map visualization
+├── gis_visualization.gif              ← Animated district-level choropleth (from presentation)
+├── 2.12.png                           ← Static QGIS map snapshot
 ├── QGIS.qgz                           ← QGIS project
 ├── State_Assembly_Districts_(2021).kml ← GIS boundary data
 ├── all.csv                            ← Aggregated crash data
